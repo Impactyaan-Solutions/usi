@@ -44,4 +44,26 @@ BUTTONS = [
                 {"id": "Palanhaar", "title": "पालनहार (Palanhaar)"},
                 {"id": "Anuprati", "title":"अनुप्रति (Anuprati)"}
             ]
-    
+
+BUTTONS_WHATSAPP = [
+    {
+        "id": "Scholarship",
+        "title": "छात्रवृत्ति",
+        "description": "Scholarship"
+    },
+    {
+        "id": "Pension",
+        "title": "पेंशन",
+        "description": "Pension"
+    },
+    {
+        "id": "Palanhaar",
+        "title": "पालनहार",
+        "description": "Palanhaar"
+    },
+    {
+        "id": "Anuprati",
+        "title": "अनुप्रति",
+        "description": "Anuprati"
+    }
+]

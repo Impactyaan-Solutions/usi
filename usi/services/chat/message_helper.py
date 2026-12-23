@@ -3,28 +3,17 @@ import frappe
 import json
 from usi.services.chat.chat_constants import (
     BUTTONS,
-    ALLOWED_INTENTS
+    ALLOWED_INTENTS,
+    BUTTONS_WHATSAPP
 )
 def send_welcome_message(session_id: str|None = None,channel:str = "Website",mobile_no:str|None = None) -> Result:
-    list_message = {
-        "type": "list",
-        "action": {
-            "button": "योजना चुनें",
-            "sections": [
-                {
-                    "title": "उपलब्ध योजनाएँ",
-                    "rows": BUTTONS
-                }
-            ]
-        }
-    }
     if channel == "Website":
         return Result.success(message="Response generated successfully", data={
             "session_id": session_id,
             "interactive_msg":{
                 "title": "नमस्कार! मैं आपका समाधान साथी हूँ।\n मैं पेंशन, पालनहार और छात्रवृत्ति से जुड़ी जानकारी में आपकी मदद के लिए यहाँ हूँ। \nकृपया नीचे दिए गए विकल्पों में से एक चुनें",
                 "content_type": "interactive",
-                "interactive": json.dumps(list_message)
+                "interactive": BUTTONS
             }
         })
     
@@ -34,7 +23,7 @@ def send_welcome_message(session_id: str|None = None,channel:str = "Website",mob
             "message": "नमस्कार! मैं आपका समाधान साथी हूँ।\n मैं पेंशन, पालनहार और छात्रवृत्ति से जुड़ी जानकारी में आपकी मदद के लिए यहाँ हूँ। \nकृपया नीचे दिए गए विकल्पों में से एक चुनें",
             "type": "Outgoing",
             "content_type": "interactive",
-            "interactive": json.dumps(list_message)
+            "buttons": json.dumps(BUTTONS_WHATSAPP, ensure_ascii=False)
         })
     msg.insert(ignore_permissions=True)
 
