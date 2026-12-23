@@ -167,9 +167,11 @@ Status change date:
 Approval Level:
 Remark:
 Institute Payment Status:
+Last Institute Payment Type:
 Last Institute Payment Date:
 Last Institute Payment Amount:
 Hostel Payment Status:
+Last Hostel Payment Type:
 Last Hostel Payment Date:
 Last Hostel Payment Amount:
 Summary:
