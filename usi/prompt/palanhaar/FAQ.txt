@@ -17,7 +17,7 @@ The child must be under 18 (extendable to 19 if completing Class 12) and fall in
 4. Children of remarried widowed mother
 5. Children of HIV/AIDS affected parents
 6. Children of leprosy-affected parents
-7. Children of estranged or absconded mother (max 3 children)
+7. Children of Nata mother (नाता जाने वाली माता) (max 3 children)
 8. Children of specially-abled (Divyang) parents (40%+ disability)
 9. Children of divorced or abandoned women receiving social security pension
 10. Children of silicosis-affected parents
@@ -79,10 +79,10 @@ Mandatory for all foster parents:
 
 Category-specific documents:
 - Orphan: Death certificates of both parents
-- Incarcerated parents: Court sentence order copy
+- Children of parents sentenced to death or life imprisonment (न्यायिक प्रक्रिया से मृत्युदण्ड/आजीवन कारावास प्राप्त माता/पिता के बच्चे)
 - Widowed/Divorced/Abandoned mother: Social Security Pension Payment Order (PPO)
 - Remarried widow: Certificate of remarriage
-- HIV/AIDS: Registration certificate with Rajasthan AIDS Control Society (Green Diary)
+- HIV/AIDS: Registration certificate with Rajasthan AIDS Control Society (Green Diary/ग्रीन डायरी)
 - Leprosy/Silicosis: Medical certificate from authorized Medical Officer
 - Specially-abled parents: Disability certificate (40%+)
 - Estranged/Absconded mother: Certificate from Sub-Divisional Officer
